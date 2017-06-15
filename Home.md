@@ -3,7 +3,7 @@
 ## Implementation steps
 
 ### Prerequsite
-Make a dir with scanned material (book, newspaper...) in jpg format.<br>
+Make a dir with scanned material (book, newspaper...) in jpg format.<br>Use these format: filename_number.jpg (eg. filename_001.jpg, filename_002.jpg...)
 
 ***
 
