@@ -1,4 +1,4 @@
-Change these lines:
+Modify these lines:
 
 7 **<title>** Your Digital Library **</title>**<br>
 8 **<meta** name="description" content="Put, your, description, here"**>**<br>
