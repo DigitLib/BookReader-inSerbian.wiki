@@ -15,6 +15,6 @@ Make a dir with scanned material (book, newspaper...) in jpg format.<br>
 
 4. Modify BookReaderJSSimple.js in BookReaderDemo dir
 
-5. Upload a scanned material dir to server and look it on server.name/dir1/dir2/ **bookreader/BookReaderDemo/index.html**
+5. Upload a scanned material dir to server and look it on<br>server.name/dir1/dir2/ **bookreader/BookReaderDemo/index.html**
 
 NOTE: If you don't have code editor use Atom, can download it at https://atom.io/
